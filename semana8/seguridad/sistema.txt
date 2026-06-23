@@ -1,0 +1,12 @@
+¿Qué información muestra cada comando?
+
+uname -a: Muestra información completa del sistema operativo y del kernel.
+hostname: Muestra el nombre del equipo o servidor.
+lscpu: Muestra información detallada del procesador (CPU).
+free -h: Muestra la memoria RAM y swap utilizada y disponible.
+df -h: Muestra el espacio utilizado y disponible en los discos.
+ip addr: Muestra la configuración de red y las direcciones IP del sistema.
+
+¿Por qué es útil conocer información del sistema cuando se administra un servidor?
+
+Es útil porque permite monitorear el estado del servidor, verificar el uso de recursos como memoria, procesador y disco, identificar posibles problemas de rendimiento, administrar correctamente la red y garantizar que los servicios funcionen de manera estable y segura.
